@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "6o6qx9hFp5jSOI3QZux7mwM8l+URJ0gVCWpI0/aVL28=",
+  "Source": "WebApiSecurity",
+  "BasePath": "_content/WebApiSecurity",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
